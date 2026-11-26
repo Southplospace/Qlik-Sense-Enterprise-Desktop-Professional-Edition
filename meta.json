@@ -1,0 +1,23 @@
+{
+  "repo": "qlik-sense-enterprise-desktop-professional-edition",
+  "product": "Qlik Sense Enterprise Desktop Professional Edition",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "qlik-sense",
+    "how-to-install-qlik-sense",
+    "how-to-setup-qlik-sense",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "qlik-sense-enterprise-desktop-professional-edition",
+    "qlik-for-windows",
+    "qlik-windows-app"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Qlik Sense Enterprise Desktop Professional Edition"
+}
